@@ -91,30 +91,6 @@ I enjoy transforming raw data into meaningful insights, developing intelligent a
 
 ---
 
-## 💼 Professional Experience
-
-**Data Entry & Administrative Intern**
-Sampath Bank PLC (Lime) | June 2026 – October 2026
-
-- Data entry and digital record management.
-- Administrative operations and documentation.
-- Information verification and data accuracy.
-
-**Software Engineering Intern**
-Royal Paints Lanka (Pvt) Ltd | December 2024 – September 2025
-
-- Software development and application maintenance.
-- Technical troubleshooting and problem-solving.
-- Application functionality improvements.
-
-**Graphic Design Intern**
-Indrajith Motor Trading Company | Chiba, Japan | October 2023 – February 2024
-
-- Social media graphics and promotional content.
-- Automotive marketing materials.
-- Digital visual communication.
-
----
 
 ## 🚀 Featured Projects
 
@@ -126,65 +102,6 @@ Indrajith Motor Trading Company | Chiba, Japan | October 2023 – February 2024
 - Used React.js, Node.js and MongoDB for application development.
 
 **Technologies:** Python · Machine Learning · Power BI · React.js · Node.js · MongoDB
-
-### 🏥 Electronic Medical Record (EMR) System
-
-- Developed a patient information management system.
-- Implemented application functionality using Laravel and PHP.
-- Worked with MySQL and MongoDB.
-
-**Technologies:** PHP · Laravel · MySQL · MongoDB
-
-### 🛒 E-Commerce Platform
-
-- Developed a full-stack e-commerce platform.
-- Integrated REST APIs for web and mobile applications.
-- Used Laravel and Flutter.
-
-**Technologies:** Laravel · Flutter · REST APIs
-
-### 🔐 Blockchain-IoT Integration for Smart Home Security: A Review
-
-- Reviewed blockchain and IoT integration for smart home security.
-- Analysed authentication, privacy and access control.
-- Compared blockchain platforms and security challenges.
-- Created an academic research paper and presentation poster.
-
-### 💻 Full-Stack Web Application Development
-
-- Developed responsive web applications.
-- Worked with HTML, CSS, JavaScript and React.js.
-- Integrated REST APIs for application functionality.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=viduravikum&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viduravikum&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=viduravikum&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🎓 Education
-
-**Staffordshire University, United Kingdom**
-
-BSc (Hons) in Computer Science  
-APIIT Kandy Campus | 2023 – 2026  
-Second Class Honours Upper Division
-
-**Trinity College Kandy**
-
-G.C.E Advanced Level – Science Stream | 2018 – 2021
-
----
 
 ## 🤝 Let's Connect
 
