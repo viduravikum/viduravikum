@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" />
+<img src="./github-banner.png" width="100%" />
 
 # Hi 👋, I'm Vidura Walisundara
 
