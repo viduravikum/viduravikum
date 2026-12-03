@@ -127,8 +127,7 @@ Developed a machine learning-based market prediction system using data collected
 
 ### 🔗 Project Repository
 
-[![View Project](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github)](YOUR_PROJECT_REPOSITORY_URL)
-
+[![View Project](https://img.shields.io/badge/View%20Project-AgroTech--MarketPredictionSystem-181717?style=for-the-badge&logo=github)](https://github.com/viduravikum/AgroTech-MarketPredictionSystem)
 
 ## 🤝 Let's Connect
 
