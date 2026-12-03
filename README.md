@@ -66,7 +66,7 @@ I enjoy transforming raw data into meaningful insights, developing intelligent a
 ### 🌐 Web & Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,php,html,css,js" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,laravel,php,html,css,js" />
 </p>
 
 **Focus Areas:** Full-Stack Development · REST APIs · Responsive Web Applications · Backend Development
