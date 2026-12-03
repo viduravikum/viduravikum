@@ -92,16 +92,43 @@ I enjoy transforming raw data into meaningful insights, developing intelligent a
 ---
 
 
-## 🚀 Featured Projects
+
+## 🚀 Featured Project
+
+<div align="center">
 
 ### 📈 Machine Learning-Based Market Prediction System
 
-- Collected, cleaned and analysed market data from Sri Lankan economic centres.
-- Trained machine learning models using Python and Google Colab.
-- Developed a Power BI dashboard for data visualisation.
-- Used React.js, Node.js and MongoDB for application development.
+*An intelligent data-driven application for market analysis and prediction.*
 
-**Technologies:** Python · Machine Learning · Power BI · React.js · Node.js · MongoDB
+</div>
+
+### 🎯 Project Overview
+
+Developed a machine learning-based market prediction system using data collected from Sri Lankan economic centres. The project focuses on analysing market data, applying machine learning models, and presenting meaningful insights through interactive visualisations.
+
+### ✨ Key Contributions
+
+- 📊 Collected, cleaned and analysed market datasets.
+- 🤖 Trained machine learning models using Python and Google Colab.
+- 📈 Developed an interactive Power BI dashboard for data visualisation and analysis.
+- 🌐 Utilised React.js and Node.js for application development.
+- 🗄️ Used MongoDB for data management.
+
+### 🛠️ Technologies Used
+
+![Python](https://skillicons.dev/icons?i=python)
+![React](https://skillicons.dev/icons?i=react)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+
+### 🔗 Project Repository
+
+[![View Project](https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github)](YOUR_PROJECT_REPOSITORY_URL)
+
 
 ## 🤝 Let's Connect
 
